@@ -1,0 +1,101 @@
+Context: PyTorch is an open-source machine learning library.
+Question: What is PyTorch?
+Answer: PyTorch is an open-source machine learning library that allows developers to build and train neural networks efficiently.
+
+Context: Transformers are models used for NLP tasks.
+Question: What are Transformers used for?
+Answer: Transformers are used for natural language processing tasks such as machine translation, text summarization, and question answering.
+
+Context: The capital of France is Paris.
+Question: What is the capital of France?
+Answer: The capital of France is Paris, which is a major cultural and political center in Europe.
+
+Context: The fastest land animal is the cheetah.
+Question: What is the fastest land animal?
+Answer: The fastest land animal is the cheetah, which can reach speeds of up to 70 miles per hour in short bursts to catch its prey.
+
+Context: Mount Everest is the highest mountain in the world.
+Question: What is the highest mountain in the world?
+Answer: Mount Everest is the highest mountain in the world, reaching an elevation of 8,848 meters above sea level.
+
+
+
+Round 2: Pen & Paper Test
+
+Focus Areas:
+
+SQL/Database: Write queries on paper (joins, group by, aggregate functions)
+
+Python / Programming: Write small scripts (array manipulation, string operations)
+
+Data Interpretation: Sometimes included
+
+Basic Data Engineering Concepts: ETL, pipelines, data types
+
+Tips:
+
+Practice writing SQL queries and Python code neatly on paper.
+
+Memorize common functions in SQL (COUNT, SUM, AVG, JOINs) and Python (len(), split(), dict operations).
+
+Keep answers structured and readable.
+
+Example Question:
+
+“Given a table sales(sale_id, customer_id, amount), write a query to find the top 3 customers by total sales.”
+
+“Write a Python snippet to count the frequency of each word in a string.”
+
+Round 3: Technical Round
+
+Focus Areas:
+
+SQL queries and Python coding
+
+Basic data engineering concepts
+
+Difference between OLTP & OLAP
+
+ETL pipelines
+
+Data warehousing basics
+
+Scenario-based questions:
+
+“How would you handle a data pipeline that fails mid-job?”
+
+“Explain a recent project where you processed data.”
+
+Tips:
+
+Be ready to explain your thought process step by step.
+
+Brush up on data modeling concepts and data transformations.
+
+They may ask mini case studies — think logically about efficiency, data integrity, and error handling.
+
+Round 4: HR Round
+
+Focus Areas:
+
+Behavioral questions and fitment
+
+Motivation for choosing data engineering and Ada Global
+
+Strengths, weaknesses, teamwork, and adaptability
+
+Tips:
+
+Use STAR method to answer: Situation, Task, Action, Result
+
+Be honest about skills — emphasize learning mindset
+
+Show enthusiasm for working with data pipelines, AI, and analytics
+
+Example Questions:
+
+“Tell me about a challenging problem you solved.”
+
+“Where do you see yourself in 3 years?”
+
+“Why Ada Global?”
